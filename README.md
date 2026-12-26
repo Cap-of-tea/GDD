@@ -15,6 +15,7 @@
   <a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-compatible-44CC11?style=flat-square" alt="MCP" /></a>
   <a href="https://registry.modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP%20Registry-listed-44CC11?style=flat-square" alt="MCP Registry" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-free%20for%20personal%20use-blue?style=flat-square" alt="License" /></a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-cap-of-tea-gdd-419e7e4e"><img src="https://mcp-index.tensorblock.co/v1/servers/github-cap-of-tea-gdd-419e7e4e/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Works%20with-Claude%20Code-F97316?style=flat-square" alt="Claude Code" />
